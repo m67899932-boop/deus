@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "jsx": "preserve",
+    "moduleResolution": "node",
+    "target": "es6"
+  },
+  "include": [
+    "app",
+    "components"
+  ]
+}
